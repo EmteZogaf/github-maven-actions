@@ -3,6 +3,6 @@ services:
   proxy:
     image: nginx:1.21
   db:
-    image: postgres:13
+    image: postgres:19
   cache:
     image: redis:7
